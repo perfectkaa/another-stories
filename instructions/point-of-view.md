@@ -1,4 +1,4 @@
-# Point of View Discipline
+# Genre & Craft Guide: Point of View
 
 ## Core Promise
 **One clear voice.** The reader knows whose head they are in, and why that matters.
@@ -14,7 +14,7 @@
 - The POV character must **want something** that the plot tests.
 - Switch POV at chapter boundaries; do not drift mid-scene.
 
-## Pitfalls
+## Common Pitfalls
 - Head-hopping (drifting between characters in one scene).
 - The omniscient voice that explains everything, so nothing is felt.
 - A POV character who only observes and never wants.

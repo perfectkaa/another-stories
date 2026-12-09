@@ -39,6 +39,10 @@ organized into three layers:
 | `genre-childrens.md` | Rules for children's fiction |
 | `genre-poetry.md` | Rules for poetry |
 | `genre-micro.md` | Rules for micro-fiction / flash |
+| `genre-dystopian.md` | Rules for dystopian |
+| `genre-mystery.md` | Rules for mystery |
+| `genre-espionage.md` | Rules for espionage |
+| `genre-romantic-comedy.md` | Rules for romantic comedy |
 
 ### Craft Guides
 
