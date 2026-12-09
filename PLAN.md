@@ -5,10 +5,10 @@
 
 ## Steps
 
-1. [ ] Commit and push existing stories (verify clean, main synced)
-2. [ ] Write The Clockmaker's Debt chapters 1-12 (fantasy/mystery/thriller, consistent time-debt rules)
-3. [ ] Write The Last Broadcast chapters 1-12 (romance/sci-fi/drama, consistent signal delay rules)
-4. [ ] Cross-check word counts, continuity, no loop-prose; commit and push both stories
+1. [x] ✅ Commit and push existing stories (verify clean, main synced)
+2. [x] ✅ Write The Clockmaker's Debt chapters 1-12 (fantasy/mystery/thriller, consistent time-debt rules)
+3. [x] ✅ Write The Last Broadcast chapters 1-12 (romance/sci-fi/drama, consistent signal delay rules)
+4. [x] ✅ Cross-check word counts, continuity, no loop-prose; commit and push both stories
 
 ## Notes
 

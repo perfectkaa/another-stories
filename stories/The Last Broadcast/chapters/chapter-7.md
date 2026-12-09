@@ -1,27 +1,87 @@
 # Chapter 7 — The Fourteenth
 
-The fourteenth was not the day Wren thought it would be.
+Wren woke before the alarm. The date on the bunk display said the fourteenth in plain station numerals, with no decoration on it at all.
 
-She had been expecting a day, in the way a person expects a door, which is to say, standing in front of it with the handle already turned, and the day had come instead, like weather, and the weather was the station, and the station was the frame, and the frame was the thirteen seconds, and the thirteen seconds were the delay, and the delay was the door, and the door was the bay, and the bay was the fourteenth, and the fourteenth was the eleven minutes, and the eleven minutes were the life, and the life was hers, and hers was the one who had not yet been told it was over, and had only been told it was about to begin, and the beginning was the fourteenth, and the fourteenth was the day, and the day was the one she was walking into, with the chalk in her pocket, and the arrow on the floor of the bay, and the override on the other side of it, and the eleven minutes ahead of her, and the eleven minutes were not behind her, and the not being behind was the life.
+She had pictured the day as a door she would have to walk through quickly. It felt, instead, like an ordinary shift that refused to stay ordinary. She dressed, drank water standing up, and checked the small piece of chalk in her pocket twice before she reached the corridor.
 
-Tomas came to the bay at dawn.
+The lower bay was quiet at dawn. The scrubbers hummed through the deck plates. Somewhere above her, the relay kept its slow, wrong rhythm, thirteen seconds behind the station clock and patient about it.
 
-He came with the tea, because he brought the tea every morning, and he came with the tools, because he checked the override every morning, and he came with the chalk, because he had found the chalk on the wall of her bunk, in the list that was not the list, and the list was the arrow, and the arrow was the thirteen, and the thirteen was the chalk, and the chalk was in his pocket, and he had not asked her about the chalk, and he had not asked her about the arrow, and he had not asked her about the relay, and he had asked her, at the door of the bay, where the arrow was pointing up, "What are you doing today?"
+Tomas arrived with tea in a sealed bulb and a canvas roll of tools. He did not seem surprised to find her there. He set the tea down by the override housing.
 
-"The fourteenth," Wren said.
+"I have checked this handle every morning since you told me about the message," he said. "I have not reported it. I have not sealed the bay. Brandt can retire me if he wants the credit for worrying."
 
-"Yes," Tomas said. "I know. I have been checking the override every morning since you told me about it. I have not told anyone else. I have not sealed anything. I have not asked you a single question. I am going to ask you one, now, because it is the only kind I have, and it is the one that is not a question, and it is the one that is the fourteenth, and the fourteenth is the eleven minutes, and the eleven minutes are the day, and the day is the life, and the life is the one you are walking into with me."
+Wren turned the tea bulb in her hands without drinking. "You could still go up. If the cycle goes wrong, nobody needs a witness down here."
 
-He put his hand on the override handle, the color of a bruise, and he held it for her, and she put her hand over his, and the hand was the size of the frame, and the frame was the size of the delay, and the delay was the size of the door, and the door was the size of the bay, and the bay was the size of the eleven minutes, and the eleven minutes were the size of the life, and the life was the one of them both, and the both was the fourteenth, and the fourteenth was the day.
+"I am not a witness," Tomas said. "I am the man who knows where the spare filters are. Also, you look as if you could use a second pair of hands rather than an audience."
 
-The relay above her head failed at noon.
+The chalk arrow was already on the floor. She stared at it longer than the mark deserved. It pointed up, toward the override handle, painted over so many times the metal looked bruised.
 
-It failed the way the Meridian had failed forty years ago, in the burn, in the letter, in the thirteen seconds, and the failure was the cycle, and the cycle was wrong, and the wrong was the eleven minutes, and the eleven minutes were the oxygen, and the oxygen was the station, and the station was the frame, and the frame was the door, and the door was the bay, and the bay was the arrow, and the arrow was the chalk, and the chalk was in her pocket, and her pocket was empty, because she had given the chalk to Tomas, and Tomas had chalked the arrow, and the arrow was on the floor, pointing up, and the up was the override, and the override was the handle, and the handle was the color of a bruise, and the bruise was the day, and the day was the fourteenth, and the fourteenth was the eleven minutes, and the eleven minutes were the life.
+She had not chalked that arrow in any memory she owned. Her shopping list still hung in chalk on her bunk wall, half erased by a sleeve. The marks were different. The intention, apparently, was not.
 
-She held the override open for eleven minutes.
+Tomas noticed her looking. He crouched, touched the arrow's tail with one fingertip, then stood again.
 
-Tomas held it with her.
+"Whoever drew it knew this room," he said. "That is enough for today."
 
-The oxygen cycled right, and the station breathed, and the frame came into phase for the first time in forty years. Wren did not think about it as a chain of events. She thought about it the way she thought about the tea Tomas brought every morning: as a fact, and a kindness, and a door that had been left open on purpose. Kestrel did not burn. It breathed. Someone was in the bay, with a man's hand over hers on the override, the chalk arrow on the floor pointing up. The eleven minutes were over.
+At noon the relay failed.
 
-She stayed in the bay until the station cycles settled. Tomas stayed too. Neither of them said much, because there was not much to say that the thirteen seconds hadn't already said. At the end of it, she wiped the arrow off the floor with her sleeve, and he caught the chalk dust before it could smudge into the grate, and they walked up together into the ordinary light, and the station breathed around them, correctly, in phase, for the first time in forty years.
+There was no explosion. The lights held. The hum through the deck dropped half a note, climbed again, and dropped a second time. Then the scrubber cycle light went amber, then red, and a calm station voice began counting the wrong cycle aloud.
+
+Eleven minutes, the message had said. Wren understood the number then, not as prophecy but as engineering. Eleven minutes was how long the station could breathe badly before the manual override had to carry the load itself.
+
+"Hands," Tomas said.
+
+They took the handle together. Her glove squeaked against the painted metal. His hand settled over hers, firm, then shifted so her wrist was not twisted under the weight.
+
+"On my count?" he asked.
+
+"On the cycle," she said. "When it peaks."
+
+They pulled. The handle moved with a grinding reluctance, as if the bay had been designed by someone who expected it never to be used. Air hissed somewhere behind the wall panels. The amber light steadied.
+
+For a moment, Wren expected relief. Instead the bay grew hotter. The red light pulsed in time with her heartbeat, which she resented. She tried to count the seconds out loud and lost track at forty.
+
+Tomas started talking instead. Not about the relay. About soup, of all things. About the bad batch they had served in the mess last week, and whether the algae stock had been older than the cook admitted.
+
+"If we survive this," he said, "I am writing a formal complaint about the soup."
+
+"You hate formal complaints," Wren said.
+
+"I hate this soup more."
+
+Her hand began to cramp around minute six. She did not let go. Tomas felt the tremor through the handle before she said anything.
+
+"Trade grip," he said. "Now. No argument. We have five minutes of argument budgeted and I want to spend them on the soup complaint."
+
+She laughed before she could stop herself. It came out bright and too loud in the small bay, exactly unlike the laugh she had heard at the end of the first message. That had startled her for days. This one was hers, breathless and annoyed and alive.
+
+They traded grip. The handle did not slip. The cycle light flickered from red to amber.
+
+"Talk again," Wren said.
+
+"About the complaint?"
+
+"About anything except soup."
+
+He talked about the viewports on the station's night side, where the stars did not twinkle and simply stayed put, which he had always found more reassuring than correct. She listened to the voice instead of the alarms. It helped her keep her shoulders down. It helped her keep pulling in short, even efforts each time the cycle peaked.
+
+At minute nine the amber light went green.
+
+Neither of them moved at first. Old habits in a bay do not vanish because a light changes colour. The scrubbers settled into their ordinary hum. The deck stopped feeling hot through her boots.
+
+"You can let go now," Tomas said quietly.
+
+"I know," Wren said. "I am deciding whether I trust it."
+
+"Smart. Decide slowly. I will hold the other side."
+
+They stayed another minute, listening. Air moved normally through the vents. The station, which had run out of phase with itself for forty years, breathed in step with its own clocks for the first time since the Meridian burned.
+
+Wren crouched and wiped the chalk arrow off the floor with her sleeve. Tomas caught most of the dust in his palm before it reached the grate. It seemed wasteful to throw away the only physical evidence anyone had left her, and childish to keep it, so they compromised: he tipped the dust into an empty sample vial and labelled it in pencil. FOURTEENTH. BAY. NOON.
+
+At the top of the stairs, the array chime sounded through the corridor speaker.
+
+Thirteen seconds late, as always. Wren stopped with her hand on the rail. Tomas stopped beside her, close enough that she could feel the warmth of his shoulder through his station suit.
+
+The new shard had begun to play above them, faint through the deck. A woman's voice. Patient. Already speaking.
+
+"Wren," it said, "do not worry about the arrow. You needed to be in the bay. You were. Now listen carefully, because the next part is harder than surviving."

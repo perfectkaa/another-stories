@@ -32,9 +32,9 @@ She had been down there once, in her first month on station, and there had been 
 
 On the fourteenth of next month, she would be there.
 
-Forty years from now, a relay would fail above her head, and for eleven minutes, the station's oxygen would cycle wrong, and she would have her hands on the override, and the override would work, because she had the hands for it, and the hands were hers, and the chalk arrow would be there, and someone would have chalked it forty years ago, against a number she had written in a message she had not yet sent.
+Forty years from now, a relay would fail above her head. For eleven minutes the station's oxygen would cycle wrong. She would be in the lower bay with her hands on the manual override, and the override would work, because she had the hands for it. They were hers. The chalk arrow would be there, too — chalked by someone forty years ago, against a number she had written in a message she had not yet sent.
 
-She did not sleep that night either. She sat in the array room with the transcript printed out on paper, because paper was the only medium that did not glitch, and she read her own words until the words stopped being hers and became someone else's, which was the way it always happened with time. The message was not from a ghost. It was not from a machine that had learned her voice. It was from the one relay left on the Meridian that had survived the burn, the last of the ship's instruments, and the relay was not dead, it was out of phase with itself, and it had been waiting, at the end of the signal path, for a signal it had sent, which is to say, it had been waiting for her, and it had been waiting for forty years, and the waiting was the whole of what it was, and the whole of what it would be, and it would not stop waiting until the one it was waiting for answered.
+She did not sleep that night. She sat in the array room with the transcript printed on paper — paper was the only medium that did not glitch — and read her own words until they stopped feeling like hers and became someone else's, which was what time did to everything eventually. The message was not from a ghost, and not from a machine that had learned her voice. It had come from the one relay on the Meridian that survived the burn. The relay was not dead; it was out of phase with itself, waiting at the end of the signal path for forty years, for the signal it had sent to arrive. It would keep waiting — that was all it was for — until the person it was waiting for finally answered.
 
 She did not answer.
 
@@ -44,4 +44,8 @@ She had been told to be somewhere.
 
 The lower bay, the fourteenth of next month, eleven minutes, her hands on the override.
 
-She went home to her bunk, where the shopping list was still chalked on the wall, and she looked at it, and she did not know why she was looking at it, but she knew, the way she knew the ephemeris, the way she knew the relay was out of phase, that the list was not the list, and the list was the arrow, and the arrow was the fourteenth, and the fourteenth was the eleven minutes, and the eleven minutes were her life, and her life was the signal, and the signal was the voice, and the voice was hers, and hers was the one who had not yet answered.
+She went home to her bunk, where the shopping list was still chalked on the wall. She looked at it for a long time without reading a word.
+
+The list was not the arrow. She knew that. But she also knew, the way she knew the ephemeris, that the fourteenth was coming, that eleven minutes of wrong air were coming with it, and that a voice which sounded exactly like hers had just told her precisely where to stand when it happened.
+
+She had not yet answered it. She intended to be in the lower bay anyway.

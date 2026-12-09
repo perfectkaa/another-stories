@@ -614,3 +614,13 @@ STORY CONTEXT (read ch9-11 for full detail, but here's the setup):
 - [10:09:52] [Orchestrator] $ git checkout -- PROGRESS.md 2>/dev/null; git status --short; git push origin main 2>&1 | tail -5; git log --oneline -3 → exit 0
 - [10:09:52] [Orchestrator] **create_plan** plan: Commit/push clean tree, then write two n
 - [10:09:57] [Orchestrator] $ cd /data/data/com.termux/files/home/projects/wasot && git add -A && git commit -m "chore: agent commit" && git push origin main && git log --oneline -3 && git status --short → exit 0
+- [10:17:23] [Orchestrator] **write_file** wrote stories/The Last Broadcast/chapters/chapter-7.md (5957b)
+- [10:17:23] [Orchestrator] **edit_file** edited stories/The Last Broadcast/chapters/chapter-1.md
+- [10:17:44] [Orchestrator] **write_file** wrote stories/The Clockmaker's Debt/chapters/chapter-11.md (8110b)
+- [10:17:54] [Orchestrator] **write_file** wrote stories/The Clockmaker's Debt/chapters/chapter-12.md (6944b)
+- [10:18:02] [Orchestrator] **edit_file** edited stories/The Last Broadcast/chapters/chapter-1.md
+- [10:18:07] [Orchestrator] **edit_file** edited stories/The Last Broadcast/chapters/chapter-1.md
+- [10:18:13] [Orchestrator] **update_plan_step** step 1 → done
+- [10:18:13] [Orchestrator] **update_plan_step** step 2 → done
+- [10:18:13] [Orchestrator] **update_plan_step** step 3 → done
+- [10:18:13] [Orchestrator] **update_plan_step** step 4 → done
