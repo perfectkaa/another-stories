@@ -1,0 +1,37 @@
+# Chapter 3 — The Unanimous Council
+
+The relay council met in a room that did not appear on the station's public plan, which was fitting, since the council itself did not.
+
+It met on Thursday, as it had met every Thursday for eleven years, in the council offices above the basement, with Director Vance presiding and a quorum of people who had, in the manner of station people, achieved perfect agreement about exactly one subject. Ines attended because she had been invited, which she understood was a formality, the way a tray invitation is a formality. She sat at the back, by the door, with her grandmother's orbit-script notebook open on her knees, and watched the council do what it had done eleven years running: nothing, unanimously, with minutes.
+
+There were seven of them. Vance. Doss, representing the archive. Two engineers from the relay maintenance crew, retired and unbothered. A council auditor who had been auditing the decommissioning for nine years and would, by all appearances, audit it forever. A dynamics officer who filed everything in duplicate. And — Ines had not expected this, and the sight of him rearranged the room for her — Captain Renner, station traffic control, who had been Petra Lind's co-operator on the relay in her final year.
+
+Renner was sixty-eight, broad, weathered, with hands that had the particular stillness of a man who had once held a signal steady. He looked at Ines once, across the room, with an expression she would spend the rest of the story trying to read, and then he looked away, and the meeting began.
+
+"Item one," said Vance. "Permanent decommissioning of Relay Meridian, unpowered, bay unlisted. The motion is to record, formally and forever, that the relay was, is, and shall remain switched off, by unanimous vote, as it has been in effect. Discussion?"
+
+The room was very quiet. The auditor for the decommissioning opened his mouth and closed it. The dynamics officer, who filed in duplicate, had filed his discussion in advance and was reading it to himself.
+
+"Captain Renner," said Vance, without looking up. "You were the second operator. You may wish to speak to the record."
+
+Renner stood. He was a large man, and the room seemed to rearrange itself around his stillness, the way the sea had rearranged itself around a girl with a ribbon. "I was the second operator," he said. "Petra was the first. I will speak to the record by saying what I said at the inquest, which is that the relay did not malfunction in her final year. It began to answer. We sent test signals to the far side and received them back in our own voices, as designed. Then we received signals we had not sent — in our own voices, saying things in the future tense. I reported this. Petra reported this. The council — " He looked at Vance. Vance's face did not change. " —the council recorded a fault and voted, unanimously, to switch the relay off and seal the logs. I have sat in this room every Thursday since, and voted with them, because the alternative was to be the man who reopened the ear of a station that could not bear to hear itself think. I will vote with them again today. Petra is dead, and the station is alive, and I choose the station as she would have, had she been given the choice we gave her."
+
+He sat down. The silence that followed was the particular silence of a room that has agreed, a long time ago, not to hear itself think.
+
+Ines stood up. She was twenty-nine years old, she filed undeliverable mail for a living, and her hands were shaking with a fury so complete it felt like a kind of calm. "The motion says the relay is unpowered," she said. "I have spent three nights in the basement listening to the station breathe, and the relay — whatever is in Bay 9, whatever the ear is pressed against — is not unpowered. It is *listening*."
+
+"Kaur," said Vance, very quietly. "Sit down."
+
+"My mother wrote me a letter about it. It arrived— " Ines stopped, because saying *fourteen years in transit* out loud in the council room was a sentence that undid the room in a specific way she had not prepared for. "It said: *Do not let the relay be switched off.* And I have now read three generations of station paperwork about this thing, and I want someone in this room to explain to me why a unanimous vote, taken every Thursday for eleven years to switch off a machine that is already off, in a bay that does not exist, is recorded in duplicate — "
+
+Renner was on his feet again, and his voice, when it came, was not the voice of the record. It was the voice of a man who had been holding a signal steady for fourteen years and had just felt it slip. "Because, girl, the vote is not to switch it off. The vote is to *keep it off* — to keep the conversation from happening — and the council records it every week because a conversation, once started, does not stop simply because nobody votes. Petra understood that. She reported the fault *because it had begun answering*, and the council understood her perfectly, and sealed the logs, and switched the thing off, and , God forgive us, they were *right* to be afraid. Whatever is in the void is not malignant. It is *attentive*. And attention from something that size, sustained for fourteen years, is a pressure no station can bear. Petra bore it for a year beside me. It killed her the way a held note kills a singer — not by error, by *continuation*. Sit down, Ines. Let us vote."
+
+Ines sat down. Her mother's unfinished sentence — *It is a conversation going wrong* — sat in her lap like a tray item.
+
+The vote was taken. Seven hands, one abstention — hers, entered at her own request, in a column the dynamics officer had not expected to need in eleven years — and the motion carried, to record for the station and forever that the Meridian Relay, in a bay that did not exist, on a station built around its listening, would remain switched off by unanimous consent.
+
+Vance closed the meeting with the efficiency of a woman closing a drawer on something that had been trying to be heard. Renner left the room without looking at Ines again. In the corridor, very quietly, so that the dynamics officer and his duplicate would not hear, he said, "Girl. Your mother didn't write that letter for you to stop the vote. There is no stopping the vote. She wrote it so that *someone* would be standing in the basement when it finishes. Listeners are not batteries. They do not run out. They change their minds about what they are listening to. And whatever is in that void has just spent fourteen years with its ear against us, learning our hums."
+
+He walked away down the corridor, broad and weathered and carrying fourteen years of held signal on his shoulders, and Ines stood in the doorway of a room that did not appear on the public plan, with her grandmother's notebook open and her mother's letter in her satchel, and understood that the unanimous council had just voted, for the eleventh year running, to keep a door closed that had — by every account she had spent three nights listening to — already, quietly, informally, been opened from the other side.
+
+From the basement below, up the stairs and through the council office's thick walls, very faintly, the station breathed its fifth hum; and this time, under it, Ines thought she could hear something breathing back — in time, in rhythm, in the exact cadence of eleven years of Thursday meetings, rising now at the end of the measure, like a note held a breath too long by a singer who has noticed she is no longer the only one singing.
