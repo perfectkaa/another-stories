@@ -1,15 +1,14 @@
-# Plan: Fix loop-collapsed chapters in all 4 stories by clean rewrite (write_file/edit_file), restore any chapter below 800 words, verify loops gone.
+# Plan: Commit/push clean tree, then write two new 12-chapter stories at 800+ words each: The Clockmaker's Debt (fantasy/mystery/thriller) and The Last Broadcast (romance/sci-fi/drama), following instructions/ craft rules
 
-**Created:** 2026-12-09T09:59:47.843Z
+**Created:** 2026-12-09T10:09:52.974Z
 **Agent:** Orchestrator
 
 ## Steps
 
-1. [ ] Rewrite Halloway House ch11-12 clean (lease rally + door closing, no 'was gone' cascade)
-2. [ ] Rewrite Long Sleep ch12 clean (Home word, wakes crew, mother in the sealed bridge)
-3. [ ] Restore Maribel from git, de-loop-king/fair tails sentence-wise, pad short chapters with consistent beats to >800w
-4. [ ] Fix Halloway 127 vs 175 year drift in ch1
-5. [ ] Final verification: word counts + loop-phrase counts for all 48 chapters
+1. [ ] Commit and push existing stories (verify clean, main synced)
+2. [ ] Write The Clockmaker's Debt chapters 1-12 (fantasy/mystery/thriller, consistent time-debt rules)
+3. [ ] Write The Last Broadcast chapters 1-12 (romance/sci-fi/drama, consistent signal delay rules)
+4. [ ] Cross-check word counts, continuity, no loop-prose; commit and push both stories
 
 ## Notes
 
