@@ -1,15 +1,15 @@
-# Plan: Write a 12-chapter story "The Unbinding of Maribel" (romance + fantasy + comedy + adventure) in stories/The Unbinding of Maribel/chapters/chapter-{1..12}.md, each 800+ words, following the instructions craft guides.
+# Plan: Fix loop-collapsed chapters in all 4 stories by clean rewrite (write_file/edit_file), restore any chapter below 800 words, verify loops gone.
 
-**Created:** 2026-12-09T08:56:43.119Z
+**Created:** 2026-12-09T09:59:47.843Z
 **Agent:** Orchestrator
 
 ## Steps
 
-1. [ ] Set up directory + outline
-2. [ ] Ch 1-4: setup & escalation
-3. [ ] Ch 5-8: midpoint & descent
-4. [ ] Ch 9-12: all-is-lost, rally, climax, resolution
-5. [ ] Run quality-checklist pass
+1. [ ] Rewrite Halloway House ch11-12 clean (lease rally + door closing, no 'was gone' cascade)
+2. [ ] Rewrite Long Sleep ch12 clean (Home word, wakes crew, mother in the sealed bridge)
+3. [ ] Restore Maribel from git, de-loop-king/fair tails sentence-wise, pad short chapters with consistent beats to >800w
+4. [ ] Fix Halloway 127 vs 175 year drift in ch1
+5. [ ] Final verification: word counts + loop-phrase counts for all 48 chapters
 
 ## Notes
 
