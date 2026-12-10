@@ -27,3 +27,9 @@ npx serve .                       # atau: python3 -m http.server
 1. Buat folder `stories/<Judul>/chapters/chapter-1.md`, `chapter-2.md`, …
 2. (Opsional) `stories/<Judul>/meta.json`: `{ "genres": ["Drama"], "synopsis": "..." }`
 3. Jalankan `node scripts/build-manifest.mjs` (atau cukup push — CI akan membangunnya).
+
+## Testing / Pengujian
+
+Jalankan `npm test` untuk memverifikasi bahwa semua 144 bab terdaftar di `stories.json`, file-nya ada, dan ter-render bersih (tanpa tag script atau placeholder yang bocor). Server lokal tidak wajib untuk tes ini.
+
+Run `npm test` to verify all 144 chapters are listed in `stories.json`, exist on disk, and render cleanly (no script tags or leaked placeholders). A local server is not required for this test.

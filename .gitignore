@@ -2,3 +2,4 @@ __pycache__/
 .agent-session.json
 PLAN.md
 PROGRESS.md
+scripts/write_chapters.py
