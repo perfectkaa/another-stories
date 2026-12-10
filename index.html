@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Another Stories — Reader</title>
+  <meta name="description" content="Read the Another Stories collection online — twelve serialized stories, chapter by chapter.">
+  <meta name="theme-color" content="#faf8f3">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+  <script>
+    // Apply saved theme before first paint to avoid a flash.
+    try {
+      var s = JSON.parse(localStorage.getItem("reader:settings") || "{}");
+      document.documentElement.dataset.theme = s.theme ||
+        (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="assets/css/reader.css">
+</head>
+<body>
+  <div id="progress" class="progress" aria-hidden="true"><span></span></div>
+
+  <header class="topbar">
+    <a href="#/" class="brand" aria-label="Library">📖 <span>Another Stories</span></a>
+    <nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>
+    <button class="icon-btn" id="settings-btn" aria-label="Reading settings" aria-expanded="false" aria-controls="settings">Aa</button>
+  </header>
+
+  <aside id="settings" class="settings" hidden aria-label="Reading settings">
+    <div class="row">
+      <span class="label">Theme</span>
+      <div class="seg" data-setting="theme">
+        <button data-value="light">Light</button>
+        <button data-value="sepia">Sepia</button>
+        <button data-value="dark">Dark</button>
+      </div>
+    </div>
+    <div class="row">
+      <span class="label">Font</span>
+      <div class="seg" data-setting="font">
+        <button data-value="serif" class="f-serif">Serif</button>
+        <button data-value="sans" class="f-sans">Sans</button>
+      </div>
+    </div>
+    <div class="row">
+      <span class="label">Size</span>
+      <div class="stepper">
+        <button id="size-down" aria-label="Smaller text">A−</button>
+        <output id="size-val">19</output>
+        <button id="size-up" aria-label="Larger text">A+</button>
+      </div>
+    </div>
+    <div class="row">
+      <span class="label">Spacing</span>
+      <div class="seg" data-setting="leading">
+        <button data-value="1.5">Tight</button>
+        <button data-value="1.75">Normal</button>
+        <button data-value="2">Loose</button>
+      </div>
+    </div>
+    <div class="row">
+      <span class="label">Width</span>
+      <div class="seg" data-setting="width">
+        <button data-value="58">Narrow</button>
+        <button data-value="68">Normal</button>
+        <button data-value="80">Wide</button>
+      </div>
+    </div>
+  </aside>
+
+  <main id="app" tabindex="-1">
+    <p class="loading">Loading…</p>
+  </main>
+
+  <footer class="site-footer">
+    <span>Another Stories</span> · <a href="#/">Library</a>
+  </footer>
+
+  <noscript><p class="loading">This reader needs JavaScript enabled.</p></noscript>
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

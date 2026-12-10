@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Redirecting… — Another Stories</title>
+  <script>
+    // Turn clean paths like /read/the-long-sleep/3 into the hash route the app understands.
+    // Works on GitHub Pages project sites (/repo-name/...) and on Vercel (root).
+    (function () {
+      var path = location.pathname;
+      var m = path.match(/^(.*?)\/((?:story|read)\/.*)$/);
+      var base = m ? m[1] : path.replace(/\/[^/]*$/, "");
+      var route = m ? "/" + m[2].replace(/\/$/, "") : "/";
+      location.replace(base + "/#" + route);
+    })();
+  </script>
+</head>
+<body>
+  <p style="font-family:system-ui,sans-serif;text-align:center;padding:4rem 1rem">
+    Page not found. <a href="./">Go to the library →</a>
+  </p>
+</body>
+</html>

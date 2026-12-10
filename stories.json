@@ -1,0 +1,1201 @@
+{
+  "generatedAt": "2026-12-10T07:20:15.719Z",
+  "count": 12,
+  "stories": [
+    {
+      "slug": "cinder-station",
+      "title": "Cinder Station",
+      "folder": "Cinder Station",
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Mystery"
+      ],
+      "synopsis": "The telephone on line three rang at 02:13, in a station where line three had been dead for thirty-two years.",
+      "author": "",
+      "chapters": [
+        {
+          "n": 1,
+          "title": "The 02:13 Caller",
+          "file": "stories/Cinder Station/chapters/chapter-1.md",
+          "words": 1914,
+          "minutes": 8
+        },
+        {
+          "n": 2,
+          "title": "The Sealed Box",
+          "file": "stories/Cinder Station/chapters/chapter-2.md",
+          "words": 987,
+          "minutes": 4
+        },
+        {
+          "n": 3,
+          "title": "Mrs. Crowe's Lilies",
+          "file": "stories/Cinder Station/chapters/chapter-3.md",
+          "words": 1498,
+          "minutes": 7
+        },
+        {
+          "n": 4,
+          "title": "The Platelayers",
+          "file": "stories/Cinder Station/chapters/chapter-4.md",
+          "words": 1232,
+          "minutes": 5
+        },
+        {
+          "n": 5,
+          "title": "The House at the Hollow",
+          "file": "stories/Cinder Station/chapters/chapter-5.md",
+          "words": 974,
+          "minutes": 4
+        },
+        {
+          "n": 6,
+          "title": "The Minute Book",
+          "file": "stories/Cinder Station/chapters/chapter-6.md",
+          "words": 890,
+          "minutes": 4
+        },
+        {
+          "n": 7,
+          "title": "The Signature",
+          "file": "stories/Cinder Station/chapters/chapter-7.md",
+          "words": 876,
+          "minutes": 4
+        },
+        {
+          "n": 8,
+          "title": "Read the Report",
+          "file": "stories/Cinder Station/chapters/chapter-8.md",
+          "words": 879,
+          "minutes": 4
+        },
+        {
+          "n": 9,
+          "title": "The Keeper",
+          "file": "stories/Cinder Station/chapters/chapter-9.md",
+          "words": 1223,
+          "minutes": 5
+        },
+        {
+          "n": 10,
+          "title": "The House Is the Wire",
+          "file": "stories/Cinder Station/chapters/chapter-10.md",
+          "words": 1061,
+          "minutes": 5
+        },
+        {
+          "n": 11,
+          "title": "The Name",
+          "file": "stories/Cinder Station/chapters/chapter-11.md",
+          "words": 945,
+          "minutes": 4
+        },
+        {
+          "n": 12,
+          "title": "The Last Call",
+          "file": "stories/Cinder Station/chapters/chapter-12.md",
+          "words": 961,
+          "minutes": 4
+        }
+      ],
+      "totalWords": 13440,
+      "minutes": 58
+    },
+    {
+      "slug": "the-clockmakers-debt",
+      "title": "The Clockmaker's Debt",
+      "folder": "The Clockmaker's Debt",
+      "genres": [
+        "Fantasy",
+        "Mystery",
+        "Thriller"
+      ],
+      "synopsis": "The letter arrived at eleven minutes past midnight, which was the wrong time for a letter, and Elias Finch knew it was wrong because his whole life had become a matter of knowing the right time.",
+      "author": "",
+      "chapters": [
+        {
+          "n": 1,
+          "title": "The Clock With No Hands",
+          "file": "stories/The Clockmaker's Debt/chapters/chapter-1.md",
+          "words": 1166,
+          "minutes": 5
+        },
+        {
+          "n": 2,
+          "title": "The Debt Book",
+          "file": "stories/The Clockmaker's Debt/chapters/chapter-2.md",
+          "words": 1067,
+          "minutes": 5
+        },
+        {
+          "n": 3,
+          "title": "The Bell Warden",
+          "file": "stories/The Clockmaker's Debt/chapters/chapter-3.md",
+          "words": 1117,
+          "minutes": 5
+        },
+        {
+          "n": 4,
+          "title": "The Widow's Thirteen",
+          "file": "stories/The Clockmaker's Debt/chapters/chapter-4.md",
+          "words": 802,
+          "minutes": 3
+        },
+        {
+          "n": 5,
+          "title": "What the Drawer Held",
+          "file": "stories/The Clockmaker's Debt/chapters/chapter-5.md",
+          "words": 920,
+          "minutes": 4
+        },
+        {
+          "n": 6,
+          "title": "The Third Stroke",
+          "file": "stories/The Clockmaker's Debt/chapters/chapter-6.md",
+          "words": 1008,
+          "minutes": 4
+        },
+        {
+          "n": 7,
+          "title": "The Room Above the Shop",
+          "file": "stories/The Clockmaker's Debt/chapters/chapter-7.md",
+          "words": 953,
+          "minutes": 4
+        },
+        {
+          "n": 8,
+          "title": "The Stairs",
+          "file": "stories/The Clockmaker's Debt/chapters/chapter-8.md",
+          "words": 1100,
+          "minutes": 5
+        },
+        {
+          "n": 9,
+          "title": "The Telling",
+          "file": "stories/The Clockmaker's Debt/chapters/chapter-9.md",
+          "words": 988,
+          "minutes": 4
+        },
+        {
+          "n": 10,
+          "title": "All the Bells",
+          "file": "stories/The Clockmaker's Debt/chapters/chapter-10.md",
+          "words": 1011,
+          "minutes": 4
+        },
+        {
+          "n": 11,
+          "title": "The One Stroke",
+          "file": "stories/The Clockmaker's Debt/chapters/chapter-11.md",
+          "words": 1515,
+          "minutes": 7
+        },
+        {
+          "n": 12,
+          "title": "New Year's Morning",
+          "file": "stories/The Clockmaker's Debt/chapters/chapter-12.md",
+          "words": 1280,
+          "minutes": 6
+        }
+      ],
+      "totalWords": 12927,
+      "minutes": 56
+    },
+    {
+      "slug": "the-grit-of-the-high-road",
+      "title": "The Grit of the High Road",
+      "folder": "The Grit of the High Road",
+      "genres": [
+        "Western",
+        "Adventure",
+        "Drama",
+        "Romance"
+      ],
+      "synopsis": "The dust came down off the pass before noon.",
+      "author": "",
+      "chapters": [
+        {
+          "n": 1,
+          "title": "The Grit",
+          "file": "stories/The Grit of the High Road/chapters/chapter-1.md",
+          "words": 1219,
+          "minutes": 5
+        },
+        {
+          "n": 2,
+          "title": "The Road Between",
+          "file": "stories/The Grit of the High Road/chapters/chapter-2.md",
+          "words": 953,
+          "minutes": 4
+        },
+        {
+          "n": 3,
+          "title": "The Toll Bridge",
+          "file": "stories/The Grit of the High Road/chapters/chapter-3.md",
+          "words": 888,
+          "minutes": 4
+        },
+        {
+          "n": 4,
+          "title": "The County Seat",
+          "file": "stories/The Grit of the High Road/chapters/chapter-4.md",
+          "words": 1111,
+          "minutes": 5
+        },
+        {
+          "n": 5,
+          "title": "The Storm at the Gatehouse",
+          "file": "stories/The Grit of the High Road/chapters/chapter-5.md",
+          "words": 848,
+          "minutes": 4
+        },
+        {
+          "n": 6,
+          "title": "The River Hall",
+          "file": "stories/The Grit of the High Road/chapters/chapter-6.md",
+          "words": 866,
+          "minutes": 4
+        },
+        {
+          "n": 7,
+          "title": "The Chain Comes Down",
+          "file": "stories/The Grit of the High Road/chapters/chapter-7.md",
+          "words": 997,
+          "minutes": 4
+        },
+        {
+          "n": 8,
+          "title": "Eli's Box",
+          "file": "stories/The Grit of the High Road/chapters/chapter-8.md",
+          "words": 1058,
+          "minutes": 5
+        },
+        {
+          "n": 9,
+          "title": "Fort Calloway",
+          "file": "stories/The Grit of the High Road/chapters/chapter-9.md",
+          "words": 1115,
+          "minutes": 5
+        },
+        {
+          "n": 10,
+          "title": "Ask June",
+          "file": "stories/The Grit of the High Road/chapters/chapter-10.md",
+          "words": 1042,
+          "minutes": 5
+        },
+        {
+          "n": 11,
+          "title": "The Headgate",
+          "file": "stories/The Grit of the High Road/chapters/chapter-11.md",
+          "words": 1124,
+          "minutes": 5
+        },
+        {
+          "n": 12,
+          "title": "The High Road",
+          "file": "stories/The Grit of the High Road/chapters/chapter-12.md",
+          "words": 1024,
+          "minutes": 4
+        }
+      ],
+      "totalWords": 12245,
+      "minutes": 53
+    },
+    {
+      "slug": "the-last-broadcast",
+      "title": "The Last Broadcast",
+      "folder": "The Last Broadcast",
+      "genres": [
+        "Romance",
+        "Sci-Fi",
+        "Drama"
+      ],
+      "synopsis": "The signal came in on a Tuesday, which is the wrong day for a miracle, and Wren Okoro, who operated the deep-space array at Station Kestrel, knew it was wrong because she had checked the ephemeris three times and the…",
+      "author": "",
+      "chapters": [
+        {
+          "n": 1,
+          "title": "The Voice Out of Time",
+          "file": "stories/The Last Broadcast/chapters/chapter-1.md",
+          "words": 922,
+          "minutes": 4
+        },
+        {
+          "n": 2,
+          "title": "The 13-Second Delay",
+          "file": "stories/The Last Broadcast/chapters/chapter-2.md",
+          "words": 804,
+          "minutes": 3
+        },
+        {
+          "n": 3,
+          "title": "The Other Wren",
+          "file": "stories/The Last Broadcast/chapters/chapter-3.md",
+          "words": 885,
+          "minutes": 4
+        },
+        {
+          "n": 4,
+          "title": "Captain Brandt",
+          "file": "stories/The Last Broadcast/chapters/chapter-4.md",
+          "words": 1028,
+          "minutes": 4
+        },
+        {
+          "n": 5,
+          "title": "First Answer",
+          "file": "stories/The Last Broadcast/chapters/chapter-5.md",
+          "words": 977,
+          "minutes": 4
+        },
+        {
+          "n": 6,
+          "title": "Elise",
+          "file": "stories/The Last Broadcast/chapters/chapter-6.md",
+          "words": 1157,
+          "minutes": 5
+        },
+        {
+          "n": 7,
+          "title": "The Fourteenth",
+          "file": "stories/The Last Broadcast/chapters/chapter-7.md",
+          "words": 1052,
+          "minutes": 5
+        },
+        {
+          "n": 8,
+          "title": "The Eleven Minutes",
+          "file": "stories/The Last Broadcast/chapters/chapter-8.md",
+          "words": 1064,
+          "minutes": 5
+        },
+        {
+          "n": 9,
+          "title": "The Name",
+          "file": "stories/The Last Broadcast/chapters/chapter-9.md",
+          "words": 871,
+          "minutes": 4
+        },
+        {
+          "n": 10,
+          "title": "Rock Bottom",
+          "file": "stories/The Last Broadcast/chapters/chapter-10.md",
+          "words": 814,
+          "minutes": 4
+        },
+        {
+          "n": 11,
+          "title": "The Roster",
+          "file": "stories/The Last Broadcast/chapters/chapter-11.md",
+          "words": 929,
+          "minutes": 4
+        },
+        {
+          "n": 12,
+          "title": "The Last Thirteen",
+          "file": "stories/The Last Broadcast/chapters/chapter-12.md",
+          "words": 964,
+          "minutes": 4
+        }
+      ],
+      "totalWords": 11467,
+      "minutes": 50
+    },
+    {
+      "slug": "the-long-quiet-return",
+      "title": "The Long Quiet Return",
+      "folder": "The Long Quiet Return",
+      "genres": [
+        "War",
+        "Drama"
+      ],
+      "synopsis": "The city of Vael did not fall in a day. It unmade itself over three winters, one ordinance at a time. First the docks were closed to foreigners, then the markets, then the river road, and finally the women at the…",
+      "author": "",
+      "chapters": [
+        {
+          "n": 1,
+          "title": "The Order That Sends Them Out",
+          "file": "stories/The Long Quiet Return/chapters/chapter-1.md",
+          "words": 956,
+          "minutes": 4
+        },
+        {
+          "n": 2,
+          "title": "The Reality of It",
+          "file": "stories/The Long Quiet Return/chapters/chapter-2.md",
+          "words": 1201,
+          "minutes": 5
+        },
+        {
+          "n": 3,
+          "title": "The Bond",
+          "file": "stories/The Long Quiet Return/chapters/chapter-3.md",
+          "words": 1098,
+          "minutes": 5
+        },
+        {
+          "n": 4,
+          "title": "The Loss That Changes the Goal",
+          "file": "stories/The Long Quiet Return/chapters/chapter-4.md",
+          "words": 1051,
+          "minutes": 5
+        },
+        {
+          "n": 5,
+          "title": "The Loss",
+          "file": "stories/The Long Quiet Return/chapters/chapter-5.md",
+          "words": 1117,
+          "minutes": 5
+        },
+        {
+          "n": 6,
+          "title": "The Plan Breaks",
+          "file": "stories/The Long Quiet Return/chapters/chapter-6.md",
+          "words": 922,
+          "minutes": 4
+        },
+        {
+          "n": 7,
+          "title": "The Real Enemy",
+          "file": "stories/The Long Quiet Return/chapters/chapter-7.md",
+          "words": 1190,
+          "minutes": 5
+        },
+        {
+          "n": 8,
+          "title": "The Cost",
+          "file": "stories/The Long Quiet Return/chapters/chapter-8.md",
+          "words": 918,
+          "minutes": 4
+        },
+        {
+          "n": 9,
+          "title": "The Dark Moment",
+          "file": "stories/The Long Quiet Return/chapters/chapter-9.md",
+          "words": 813,
+          "minutes": 4
+        },
+        {
+          "n": 10,
+          "title": "The Return",
+          "file": "stories/The Long Quiet Return/chapters/chapter-10.md",
+          "words": 869,
+          "minutes": 4
+        },
+        {
+          "n": 11,
+          "title": "The Ledger, Returned",
+          "file": "stories/The Long Quiet Return/chapters/chapter-11.md",
+          "words": 840,
+          "minutes": 4
+        },
+        {
+          "n": 12,
+          "title": "The Long Quiet",
+          "file": "stories/The Long Quiet Return/chapters/chapter-12.md",
+          "words": 1004,
+          "minutes": 4
+        }
+      ],
+      "totalWords": 11979,
+      "minutes": 52
+    },
+    {
+      "slug": "the-long-sleep",
+      "title": "The Long Sleep",
+      "folder": "The Long Sleep",
+      "genres": [
+        "Sci-Fi",
+        "Mystery"
+      ],
+      "synopsis": "The first thing Yael Orso knew was that the air was wrong.",
+      "author": "",
+      "chapters": [
+        {
+          "n": 1,
+          "title": "The Cold Waking",
+          "file": "stories/The Long Sleep/chapters/chapter-1.md",
+          "words": 968,
+          "minutes": 4
+        },
+        {
+          "n": 2,
+          "title": "Bay 7,412",
+          "file": "stories/The Long Sleep/chapters/chapter-2.md",
+          "words": 848,
+          "minutes": 4
+        },
+        {
+          "n": 3,
+          "title": "The Other Waker",
+          "file": "stories/The Long Sleep/chapters/chapter-3.md",
+          "words": 929,
+          "minutes": 4
+        },
+        {
+          "n": 4,
+          "title": "Which Side of the Door",
+          "file": "stories/The Long Sleep/chapters/chapter-4.md",
+          "words": 1437,
+          "minutes": 6
+        },
+        {
+          "n": 5,
+          "title": "Home",
+          "file": "stories/The Long Sleep/chapters/chapter-5.md",
+          "words": 1806,
+          "minutes": 8
+        },
+        {
+          "n": 6,
+          "title": "The One Who Paints",
+          "file": "stories/The Long Sleep/chapters/chapter-6.md",
+          "words": 2031,
+          "minutes": 9
+        },
+        {
+          "n": 7,
+          "title": "The Sitting One",
+          "file": "stories/The Long Sleep/chapters/chapter-7.md",
+          "words": 1490,
+          "minutes": 6
+        },
+        {
+          "n": 8,
+          "title": "What the Boy Carried",
+          "file": "stories/The Long Sleep/chapters/chapter-8.md",
+          "words": 812,
+          "minutes": 4
+        },
+        {
+          "n": 9,
+          "title": "The Mother",
+          "file": "stories/The Long Sleep/chapters/chapter-9.md",
+          "words": 989,
+          "minutes": 4
+        },
+        {
+          "n": 10,
+          "title": "Gone",
+          "file": "stories/The Long Sleep/chapters/chapter-10.md",
+          "words": 861,
+          "minutes": 4
+        },
+        {
+          "n": 11,
+          "title": "The Waking Word",
+          "file": "stories/The Long Sleep/chapters/chapter-11.md",
+          "words": 880,
+          "minutes": 4
+        },
+        {
+          "n": 12,
+          "title": "Home",
+          "file": "stories/The Long Sleep/chapters/chapter-12.md",
+          "words": 1559,
+          "minutes": 7
+        }
+      ],
+      "totalWords": 14610,
+      "minutes": 64
+    },
+    {
+      "slug": "the-meridian-letters",
+      "title": "The Meridian Letters",
+      "folder": "The Meridian Letters",
+      "genres": [
+        "Sci-Fi",
+        "Drama",
+        "Mystery"
+      ],
+      "synopsis": "The letter arrived on a Tuesday. It had been in transit for fourteen years.",
+      "author": "",
+      "chapters": [
+        {
+          "n": 1,
+          "title": "The Letter That Arrived Fourteen Years Late",
+          "file": "stories/The Meridian Letters/chapters/chapter-1.md",
+          "words": 1226,
+          "minutes": 5
+        },
+        {
+          "n": 2,
+          "title": "What the Relay Hears",
+          "file": "stories/The Meridian Letters/chapters/chapter-2.md",
+          "words": 1094,
+          "minutes": 5
+        },
+        {
+          "n": 3,
+          "title": "The Unanimous Council",
+          "file": "stories/The Meridian Letters/chapters/chapter-3.md",
+          "words": 1330,
+          "minutes": 6
+        },
+        {
+          "n": 4,
+          "title": "The Seal in the Cold Storage",
+          "file": "stories/The Meridian Letters/chapters/chapter-4.md",
+          "words": 1358,
+          "minutes": 6
+        },
+        {
+          "n": 5,
+          "title": "The Conversation Going Wrong",
+          "file": "stories/The Meridian Letters/chapters/chapter-5.md",
+          "words": 1143,
+          "minutes": 5
+        },
+        {
+          "n": 6,
+          "title": "The Far Side Speaks",
+          "file": "stories/The Meridian Letters/chapters/chapter-6.md",
+          "words": 1262,
+          "minutes": 5
+        },
+        {
+          "n": 7,
+          "title": "The Listening Arrives",
+          "file": "stories/The Meridian Letters/chapters/chapter-7.md",
+          "words": 1087,
+          "minutes": 5
+        },
+        {
+          "n": 8,
+          "title": "The Answer, Answered",
+          "file": "stories/The Meridian Letters/chapters/chapter-8.md",
+          "words": 1226,
+          "minutes": 5
+        },
+        {
+          "n": 9,
+          "title": "The Keeper's Ledger",
+          "file": "stories/The Meridian Letters/chapters/chapter-9.md",
+          "words": 1085,
+          "minutes": 5
+        },
+        {
+          "n": 10,
+          "title": "Thursday, Without a Vote",
+          "file": "stories/The Meridian Letters/chapters/chapter-10.md",
+          "words": 1103,
+          "minutes": 5
+        },
+        {
+          "n": 11,
+          "title": "The Choice, Filed Honestly",
+          "file": "stories/The Meridian Letters/chapters/chapter-11.md",
+          "words": 1586,
+          "minutes": 7
+        },
+        {
+          "n": 12,
+          "title": "The Relay, Handed Over",
+          "file": "stories/The Meridian Letters/chapters/chapter-12.md",
+          "words": 1265,
+          "minutes": 6
+        }
+      ],
+      "totalWords": 14765,
+      "minutes": 64
+    },
+    {
+      "slug": "the-salt-road",
+      "title": "The Salt Road",
+      "folder": "The Salt Road",
+      "genres": [
+        "Drama",
+        "Adventure"
+      ],
+      "synopsis": "Nadia Ferro found the body at the mouth of the Kettle, where the cold river ran out to meet the warm sea and the two of them knocked each other apart all day long. It was the kind of place no one dove, because…",
+      "author": "",
+      "chapters": [
+        {
+          "n": 1,
+          "title": "The Man Who Wouldn't Come Up",
+          "file": "stories/The Salt Road/chapters/chapter-1.md",
+          "words": 1046,
+          "minutes": 5
+        },
+        {
+          "n": 2,
+          "title": "The Blue Boat",
+          "file": "stories/The Salt Road/chapters/chapter-2.md",
+          "words": 1083,
+          "minutes": 5
+        },
+        {
+          "n": 3,
+          "title": "The Man on the Dock",
+          "file": "stories/The Salt Road/chapters/chapter-3.md",
+          "words": 1069,
+          "minutes": 5
+        },
+        {
+          "n": 4,
+          "title": "The Debt-Runner",
+          "file": "stories/The Salt Road/chapters/chapter-4.md",
+          "words": 1175,
+          "minutes": 5
+        },
+        {
+          "n": 5,
+          "title": "The Message in the Keeping",
+          "file": "stories/The Salt Road/chapters/chapter-5.md",
+          "words": 830,
+          "minutes": 4
+        },
+        {
+          "n": 6,
+          "title": "The Descent",
+          "file": "stories/The Salt Road/chapters/chapter-6.md",
+          "words": 871,
+          "minutes": 4
+        },
+        {
+          "n": 7,
+          "title": "The Guild in the Kettle",
+          "file": "stories/The Salt Road/chapters/chapter-7.md",
+          "words": 861,
+          "minutes": 4
+        },
+        {
+          "n": 8,
+          "title": "The Taking",
+          "file": "stories/The Salt Road/chapters/chapter-8.md",
+          "words": 979,
+          "minutes": 4
+        },
+        {
+          "n": 9,
+          "title": "The Strain",
+          "file": "stories/The Salt Road/chapters/chapter-9.md",
+          "words": 1232,
+          "minutes": 5
+        },
+        {
+          "n": 10,
+          "title": "All Is Lost",
+          "file": "stories/The Salt Road/chapters/chapter-10.md",
+          "words": 997,
+          "minutes": 4
+        },
+        {
+          "n": 11,
+          "title": "The Rally",
+          "file": "stories/The Salt Road/chapters/chapter-11.md",
+          "words": 1078,
+          "minutes": 5
+        },
+        {
+          "n": 12,
+          "title": "The Salt Road",
+          "file": "stories/The Salt Road/chapters/chapter-12.md",
+          "words": 2110,
+          "minutes": 9
+        }
+      ],
+      "totalWords": 13331,
+      "minutes": 58
+    },
+    {
+      "slug": "the-tenants-of-halloway-house",
+      "title": "The Tenants of Halloway House",
+      "folder": "The Tenants of Halloway House",
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "synopsis": "The demon ate the rosary.",
+      "author": "",
+      "chapters": [
+        {
+          "n": 1,
+          "title": "The Raccoon",
+          "file": "stories/The Tenants of Halloway House/chapters/chapter-1.md",
+          "words": 1710,
+          "minutes": 7
+        },
+        {
+          "n": 2,
+          "title": "The Tenant",
+          "file": "stories/The Tenants of Halloway House/chapters/chapter-2.md",
+          "words": 2620,
+          "minutes": 11
+        },
+        {
+          "n": 3,
+          "title": "The Journal",
+          "file": "stories/The Tenants of Halloway House/chapters/chapter-3.md",
+          "words": 2713,
+          "minutes": 12
+        },
+        {
+          "n": 4,
+          "title": "The Smell",
+          "file": "stories/The Tenants of Halloway House/chapters/chapter-4.md",
+          "words": 1407,
+          "minutes": 6
+        },
+        {
+          "n": 5,
+          "title": "The First Tenant",
+          "file": "stories/The Tenants of Halloway House/chapters/chapter-5.md",
+          "words": 1337,
+          "minutes": 6
+        },
+        {
+          "n": 6,
+          "title": "The One Who Never Left",
+          "file": "stories/The Tenants of Halloway House/chapters/chapter-6.md",
+          "words": 1912,
+          "minutes": 8
+        },
+        {
+          "n": 7,
+          "title": "The Kindness That Stops",
+          "file": "stories/The Tenants of Halloway House/chapters/chapter-7.md",
+          "words": 1135,
+          "minutes": 5
+        },
+        {
+          "n": 8,
+          "title": "The House That Was a House",
+          "file": "stories/The Tenants of Halloway House/chapters/chapter-8.md",
+          "words": 1009,
+          "minutes": 4
+        },
+        {
+          "n": 9,
+          "title": "The Door",
+          "file": "stories/The Tenants of Halloway House/chapters/chapter-9.md",
+          "words": 1837,
+          "minutes": 8
+        },
+        {
+          "n": 10,
+          "title": "All Is Lost",
+          "file": "stories/The Tenants of Halloway House/chapters/chapter-10.md",
+          "words": 1388,
+          "minutes": 6
+        },
+        {
+          "n": 11,
+          "title": "The Lease Rally",
+          "file": "stories/The Tenants of Halloway House/chapters/chapter-11.md",
+          "words": 1955,
+          "minutes": 9
+        },
+        {
+          "n": 12,
+          "title": "The Door, Closed",
+          "file": "stories/The Tenants of Halloway House/chapters/chapter-12.md",
+          "words": 1455,
+          "minutes": 6
+        }
+      ],
+      "totalWords": 20478,
+      "minutes": 89
+    },
+    {
+      "slug": "the-tide-eye-of-gritmouth",
+      "title": "The Tide-Eye of Gritmouth",
+      "folder": "The Tide-Eye of Gritmouth",
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Comedy"
+      ],
+      "synopsis": "The staircase had forty-one steps going up and nine coming down, and Bessie Marrow had used twenty-three of both.",
+      "author": "",
+      "chapters": [
+        {
+          "n": 1,
+          "title": "The Staircase That Counted Wrong",
+          "file": "stories/The Tide-Eye of Gritmouth/chapters/chapter-1.md",
+          "words": 1287,
+          "minutes": 6
+        },
+        {
+          "n": 2,
+          "title": "No Magic Preferred",
+          "file": "stories/The Tide-Eye of Gritmouth/chapters/chapter-2.md",
+          "words": 1382,
+          "minutes": 6
+        },
+        {
+          "n": 3,
+          "title": "Eight Crowns a Month",
+          "file": "stories/The Tide-Eye of Gritmouth/chapters/chapter-3.md",
+          "words": 1349,
+          "minutes": 6
+        },
+        {
+          "n": 4,
+          "title": "The Boy with the Bucket",
+          "file": "stories/The Tide-Eye of Gritmouth/chapters/chapter-4.md",
+          "words": 942,
+          "minutes": 4
+        },
+        {
+          "n": 5,
+          "title": "The Mud Tells the Truth",
+          "file": "stories/The Tide-Eye of Gritmouth/chapters/chapter-5.md",
+          "words": 1128,
+          "minutes": 5
+        },
+        {
+          "n": 6,
+          "title": "One Block at a Time",
+          "file": "stories/The Tide-Eye of Gritmouth/chapters/chapter-6.md",
+          "words": 1069,
+          "minutes": 5
+        },
+        {
+          "n": 7,
+          "title": "The Offering Bowl",
+          "file": "stories/The Tide-Eye of Gritmouth/chapters/chapter-7.md",
+          "words": 956,
+          "minutes": 4
+        },
+        {
+          "n": 8,
+          "title": "The Refusal",
+          "file": "stories/The Tide-Eye of Gritmouth/chapters/chapter-8.md",
+          "words": 870,
+          "minutes": 4
+        },
+        {
+          "n": 9,
+          "title": "What the Water Took",
+          "file": "stories/The Tide-Eye of Gritmouth/chapters/chapter-9.md",
+          "words": 1117,
+          "minutes": 5
+        },
+        {
+          "n": 10,
+          "title": "The Stair That Wasn't There",
+          "file": "stories/The Tide-Eye of Gritmouth/chapters/chapter-10.md",
+          "words": 1057,
+          "minutes": 5
+        },
+        {
+          "n": 11,
+          "title": "The Minder at the Door",
+          "file": "stories/The Tide-Eye of Gritmouth/chapters/chapter-11.md",
+          "words": 971,
+          "minutes": 4
+        },
+        {
+          "n": 12,
+          "title": "The Season It Kept",
+          "file": "stories/The Tide-Eye of Gritmouth/chapters/chapter-12.md",
+          "words": 1328,
+          "minutes": 6
+        }
+      ],
+      "totalWords": 13456,
+      "minutes": 59
+    },
+    {
+      "slug": "the-unbinding-of-maribel",
+      "title": "The Unbinding of Maribel",
+      "folder": "The Unbinding of Maribel",
+      "genres": [
+        "Fantasy"
+      ],
+      "synopsis": "Rain hammered the tin roof of the Drowned Lantern, a spell-saloon wedged between two dead oaks where the road to the capital used to be. Maribel Voss wiped a glass that was already clean, a nervous habit she'd…",
+      "author": "",
+      "chapters": [
+        {
+          "n": 1,
+          "title": "The Saloon at the End of Nowhere",
+          "file": "stories/The Unbinding of Maribel/chapters/chapter-1.md",
+          "words": 1023,
+          "minutes": 4
+        },
+        {
+          "n": 2,
+          "title": "The Price of a Button",
+          "file": "stories/The Unbinding of Maribel/chapters/chapter-2.md",
+          "words": 1508,
+          "minutes": 7
+        },
+        {
+          "n": 3,
+          "title": "What the Rain Left Behind",
+          "file": "stories/The Unbinding of Maribel/chapters/chapter-3.md",
+          "words": 1190,
+          "minutes": 5
+        },
+        {
+          "n": 4,
+          "title": "Ysolde, and the Closed Hand",
+          "file": "stories/The Unbinding of Maribel/chapters/chapter-4.md",
+          "words": 1161,
+          "minutes": 5
+        },
+        {
+          "n": 5,
+          "title": "The Pass Has Opinions",
+          "file": "stories/The Unbinding of Maribel/chapters/chapter-5.md",
+          "words": 1300,
+          "minutes": 6
+        },
+        {
+          "n": 6,
+          "title": "The Fox, and the First Cost",
+          "file": "stories/The Unbinding of Maribel/chapters/chapter-6.md",
+          "words": 1289,
+          "minutes": 6
+        },
+        {
+          "n": 7,
+          "title": "The Cutting",
+          "file": "stories/The Unbinding of Maribel/chapters/chapter-7.md",
+          "words": 1003,
+          "minutes": 4
+        },
+        {
+          "n": 8,
+          "title": "The Cost Comes Due",
+          "file": "stories/The Unbinding of Maribel/chapters/chapter-8.md",
+          "words": 953,
+          "minutes": 4
+        },
+        {
+          "n": 9,
+          "title": "What the Fox Forgets",
+          "file": "stories/The Unbinding of Maribel/chapters/chapter-9.md",
+          "words": 898,
+          "minutes": 4
+        },
+        {
+          "n": 10,
+          "title": "The Capital, and the Closed Hand",
+          "file": "stories/The Unbinding of Maribel/chapters/chapter-10.md",
+          "words": 1018,
+          "minutes": 4
+        },
+        {
+          "n": 11,
+          "title": "The Root, and the Record",
+          "file": "stories/The Unbinding of Maribel/chapters/chapter-11.md",
+          "words": 935,
+          "minutes": 4
+        },
+        {
+          "n": 12,
+          "title": "The Drowned Lantern, Relit",
+          "file": "stories/The Unbinding of Maribel/chapters/chapter-12.md",
+          "words": 1482,
+          "minutes": 6
+        }
+      ],
+      "totalWords": 13760,
+      "minutes": 60
+    },
+    {
+      "slug": "to-let-haunted",
+      "title": "To Let, Haunted",
+      "folder": "To Let, Haunted",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Fantasy"
+      ],
+      "synopsis": "The notice in the window of 47 Mallow Court read, in a hand that kept changing its own mind:",
+      "author": "",
+      "chapters": [
+        {
+          "n": 1,
+          "title": "The Flat at 47 Mallow Court",
+          "file": "stories/To Let, Haunted/chapters/chapter-1.md",
+          "words": 831,
+          "minutes": 4
+        },
+        {
+          "n": 2,
+          "title": "The Rules of 47 Mallow Court",
+          "file": "stories/To Let, Haunted/chapters/chapter-2.md",
+          "words": 1115,
+          "minutes": 5
+        },
+        {
+          "n": 3,
+          "title": "The First Tenant",
+          "file": "stories/To Let, Haunted/chapters/chapter-3.md",
+          "words": 1006,
+          "minutes": 4
+        },
+        {
+          "n": 4,
+          "title": "Mrs. Pemberton's Coffee Morning",
+          "file": "stories/To Let, Haunted/chapters/chapter-4.md",
+          "words": 933,
+          "minutes": 4
+        },
+        {
+          "n": 5,
+          "title": "The Landlord's Daughter",
+          "file": "stories/To Let, Haunted/chapters/chapter-5.md",
+          "words": 917,
+          "minutes": 4
+        },
+        {
+          "n": 6,
+          "title": "Two Witches",
+          "file": "stories/To Let, Haunted/chapters/chapter-6.md",
+          "words": 902,
+          "minutes": 4
+        },
+        {
+          "n": 7,
+          "title": "The Wailing Stops",
+          "file": "stories/To Let, Haunted/chapters/chapter-7.md",
+          "words": 924,
+          "minutes": 4
+        },
+        {
+          "n": 8,
+          "title": "The Unfinished Escapement",
+          "file": "stories/To Let, Haunted/chapters/chapter-8.md",
+          "words": 854,
+          "minutes": 4
+        },
+        {
+          "n": 9,
+          "title": "The Broken Watch",
+          "file": "stories/To Let, Haunted/chapters/chapter-9.md",
+          "words": 833,
+          "minutes": 4
+        },
+        {
+          "n": 10,
+          "title": "The Green Watch",
+          "file": "stories/To Let, Haunted/chapters/chapter-10.md",
+          "words": 955,
+          "minutes": 4
+        },
+        {
+          "n": 11,
+          "title": "What Penny Decided",
+          "file": "stories/To Let, Haunted/chapters/chapter-11.md",
+          "words": 1271,
+          "minutes": 6
+        },
+        {
+          "n": 12,
+          "title": "Renewal",
+          "file": "stories/To Let, Haunted/chapters/chapter-12.md",
+          "words": 933,
+          "minutes": 4
+        }
+      ],
+      "totalWords": 11474,
+      "minutes": 50
+    }
+  ]
+}

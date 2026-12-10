@@ -1,0 +1,6 @@
+PLAN.md
+PROGRESS.md
+.agent-session.json
+instructions
+scripts/__pycache__
+scripts/*.py
