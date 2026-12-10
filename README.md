@@ -11,8 +11,7 @@ A static, zero-dependency reader site for the stories in `stories/`.
 
 ## Jalankan lokal / Run locally
 ```bash
-node scripts/build-manifest.mjs   # buat stories.json
-npx serve .                       # atau: python3 -m http.server
+npm run dev        # buat stories.json + server di http://localhost:3000 (tanpa dependensi)
 ```
 
 ## Deploy ke Vercel
@@ -30,6 +29,6 @@ npx serve .                       # atau: python3 -m http.server
 
 ## Testing / Pengujian
 
-Jalankan `npm test` untuk memverifikasi bahwa semua 144 bab terdaftar di `stories.json`, file-nya ada, dan ter-render bersih (tanpa tag script atau placeholder yang bocor). Server lokal tidak wajib untuk tes ini.
-
-Run `npm test` to verify all 144 chapters are listed in `stories.json`, exist on disk, and render cleanly (no script tags or leaked placeholders). A local server is not required for this test.
+`npm test` menjalankan dua pengecekan / runs two checks:
+- `scripts/smoke-test.mjs` — semua bab di `stories.json` ada dan ter-render bersih / every chapter exists and renders cleanly.
+- `scripts/http-check.mjs` — menyalakan server lokal dan memastikan semua halaman, aset, dan URL bab (yang di-encode) mengembalikan 200 / starts the local server and checks every page, asset and encoded chapter URL returns 200.

@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build-manifest.mjs",
-    "dev": "node scripts/build-manifest.mjs && npx --yes serve -l 3000 .",
-    "test": "node scripts/smoke-test.mjs"
+    "dev": "node scripts/build-manifest.mjs && node scripts/serve.mjs 3000",
+    "start": "node scripts/serve.mjs",
+    "test": "node scripts/smoke-test.mjs && node scripts/http-check.mjs"
   }
 }
